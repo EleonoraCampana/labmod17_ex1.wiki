@@ -2,8 +2,8 @@
 ## Modellazione del manico
 ### Ho iniziato con l'inserire le immagini delle tre viste ortogonali dell'oggetto.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/1.PNG)
-### Per la realizzazione del manico sono partita da un cilindro. Ho inserito una serie di loop di cui poi ho modificato ampiezza e posizione facendo in modo che il cilindro seguisse la forma dell'oggetto.![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/3.PNG) 
-### Agli estremi del manico ho inserito una serie di loop ravvicinati per far si che gli spigoli fossero più netti. Ho infine estruso una faccia per ottenere la sporgenza tipica dell'oggetto.![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/4.PNG)
+### Per la realizzazione del manico sono partita da un cilindro. Ho inserito una serie di loop di cui poi ho modificato ampiezza e posizione tramite il comando sposta e scala, facendo in modo che il cilindro seguisse la forma dell'oggetto.![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/3.PNG) 
+### Agli estremi del manico ho inserito una serie di loop ravvicinati per far si che gli spigoli fossero più netti. Ho infine estruso una faccia per ottenere la sporgenza tipica dell'oggetto con il comando Bevel.![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/4.PNG)
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/5.PNG)
 ### Per la realizzazione dell'anello all'estremità del manico ho disegnato una linea che ne riprendesse l'andamento. Ho poi selezionato il poligono della faccia da cui l'anello parte e ho usato il comando extrude along spline. Infine ho usato il tasto simmetria per completare l'elemento.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/11PNG.PNG)
