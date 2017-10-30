@@ -28,3 +28,4 @@
 ### Ho dato poi la tridimensionalità all'intera struttura tramite il comando Shell.
 ![](https://raw.githubusercontent.com/EleonoraCampana/labmod17_ex1/master/img/tutorial/24.PNG)
 ### Infine ho unito spatola e manico con il comando Attach.
+
